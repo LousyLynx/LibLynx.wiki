@@ -1,2 +1,2 @@
 Quick reference pages:
- * None yet
+ * [Getting Started](https://github.com/LousyLynx/LibLynx/wiki/Getting-Started)
