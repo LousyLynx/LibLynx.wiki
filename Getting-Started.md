@@ -1,8 +1,9 @@
 # Getting Started
 In this section, you will learn how to setup your environment, and get you ready to add blocks, and items!
 ### Table of contents
-1. [Setting up your forge environment](https://github.com/LousyLynx/LibLynx/wiki/getting_started#user-content-setting-up-your-forge-environment)
-2. [Adding the LibLynx dependency](https://github.com/LousyLynx/LibLynx/wiki/getting_started#user-content-adding-the-liblynx-dependency)
+1. [Setting up your forge environment](https://github.com/LousyLynx/LibLynx/wiki/Getting-Started#user-content-setting-up-your-forge-environment)
+2. [Adding the LibLynx dependency](https://github.com/LousyLynx/LibLynx/wiki/Getting-Started#user-content-adding-the-liblynx-dependency)
+3. [Finishing up](https://github.com/LousyLynx/LibLynx/wiki/Getting-Started#user-content-finishing-up)
 
 ### Prerequisites
 * There are no prerequisites for this section.
